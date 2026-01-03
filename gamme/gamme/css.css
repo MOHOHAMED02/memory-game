@@ -1,0 +1,234 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(50deg, transparent, #1e90e5 60%,#1878da 70% ), url("images.jpg");
+    font-family: arial;
+    position: relative;
+    text-align: center;
+}
+#startgame {
+    margin: auto;
+    padding: 30px;
+    width: 300px;
+    background: linear-gradient(50deg, #999999 50%, #0020d0 60%);
+    color: green;
+    border-radius: 10px;
+}
+
+#startgame p {
+    background: linear-gradient(50deg, #999999 50%, #0020d0 60%);
+    color: black;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+#startgame p:hover {
+    background-color: green;
+    background-size: 250%;
+}
+
+.main {
+    background: linear-gradient(50deg, #007c01 55% );
+    width: 250px;
+    padding-bottom: 10px;
+    margin: auto;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+@media only screen and (min-width: 768px) {
+.main {
+     width: 490px;
+}
+}
+
+@media only screen and (min-width: 1024px) {
+.main {
+        width: 700px;
+}
+}
+
+.Cards {
+    background-color: red;
+    background-image: url('images.jpg');
+    border-radius: 10px;
+    width: 150px;
+    height: 150px;
+    float: left;
+    margin: 10px 0 0 10px;
+}
+
+@media only screen and (min-width: 1024px) {
+.Cards {
+    width: 100px;
+    height: 100px;
+}
+}
+
+.Cards.play:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.Cards img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: solid 0.5px transparent;
+    border-radius: 10px;
+}
+
+.Cards .outlined {
+    border: solid 1px black;
+    background-color: white;
+    opacity: 1;
+}
+
+/* STATUS bar */
+#state {
+    background-color: rgb(13, 14, 31);
+    background-size: 250%;
+    width: 230px;
+    line-height: 30px;
+    float: left;
+    margin: 10px 0 0 10px;
+    padding: 0 10px;
+    color: blue;
+    font-size: 20px;
+}
+
+@media only screen and (min-width: 768px) {
+    #state {
+        width: 290px;
+    }
+}
+
+@media only screen and (min-width: 1024px) {
+    #state {
+        width: 650px;
+        font-weight: 800;
+    }
+}
+
+#time {
+    float: left;
+}
+
+    #time::after {
+        content: " sec";
+    }
+
+#score {
+    text-align: center;
+}
+
+    #score::after {
+        content: " points";
+    }
+
+/* FOOTER */
+footer p {
+    color: white;
+    padding: 5px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+    footer p a {
+        color: #ddd;
+        text-decoration: none;
+    }
+
+        footer p a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+.hidden {
+    display: none !important;
+}
+
+.show {
+    display: block;
+}
+#pre {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+
+#pre h2, #post h2 {
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* POST modal window */
+#post {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    border-radius: 10px;
+}
+
+    #post > div {
+        width: 300px;
+        padding: 20px 0 40px;
+        background: linear-gradient(50deg, #999999 50%, #0020d0 60%);
+        color: black;
+        border-radius: 10px;
+        font-weight: bold;
+    }
+
+    #post p:first-child,
+    #post #EndGame {
+        font-weight: bold;
+        letter-spacing: 2px;
+        margin: auto;
+        padding: 10px 20px;
+    }
+
+    #post #again {
+        color: black;
+        text-decoration: none;
+        margin: auto;
+        padding: 10px 20px;
+        width: 160px;
+        border-radius:10px;
+        
+    }
+
+        #post #again:hover {
+            background: linear-gradient(50deg, #999999 50%, #0020d0 60%);
+            background-size: 250%;
+            color: rgb(11, 20, 165);
+            cursor: pointer;
+        }

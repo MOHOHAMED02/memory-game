@@ -1,0 +1,29 @@
+<section class="main">
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div class="Cards play"></div>
+        <div id="state">
+            <span id="score">0</span>
+        </div>
+    </section>
